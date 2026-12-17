@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 486" width="1120" height="486" role="img" aria-labelledby="title description">
+  <title id="title">Cedar &amp; Stone · From cart to delivery</title>
+  <desc id="description">Two bags of house blend at $18 each and a $24 mug make a $60 cart. At checkout, pickup at the roastery is free and standard US shipping is $9.</desc>
+  <style>
+    text { fill: #26241c; font: 21px Arial, sans-serif; }
+    .heading { font: bold 38px Georgia, serif; }
+    .caption { font: bold 15px Arial, sans-serif; letter-spacing: 2.3px; }
+    .label { font-weight: bold; }
+    .note { fill: #645d50; font-size: 19px; }
+    .cream { fill: #fffcf3; }
+    .gold { fill: #efd09a; }
+    .right { text-anchor: end; }
+  </style>
+  <rect width="1120" height="486" rx="22" fill="#eee6d8"/>
+  <rect x="24" y="24" width="612" height="438" rx="15" fill="#fffdf9"/>
+  <g transform="translate(57 61)">
+    <g transform="rotate(33 12 9)">
+      <ellipse cx="12" cy="6" rx="9" ry="13" fill="#1f5a3d"/>
+      <path d="M11-6C18 1 5 8 13 18" stroke="#fffdf9" stroke-width="2" fill="none"/>
+    </g>
+    <text x="36" y="12" class="caption" style="fill:#1f5a3d">CEDAR &amp; STONE</text>
+    <text y="62" class="heading">Your cart</text>
+    <path d="M0 86H546M0 204H546M0 315H546" stroke="#ded3c1" stroke-width="1.5"/>
+    <g transform="translate(0 102)">
+      <rect width="96" height="84" rx="10" fill="#efe6d6"/>
+      <ellipse cx="49" cy="73" rx="32" ry="4" fill="#d9cbae"/>
+      <path d="M29 11H64L70 22V68L64 72H26V22Z" fill="#225b40"/>
+      <path d="M64 11L70 22V68L64 72L61 65V23Z" fill="#16442f"/>
+      <path d="M28 10H65V17H28Z" fill="#123e2c"/>
+      <path d="M31 13H62" stroke="#679176"/>
+      <rect x="33" y="29" width="23" height="27" rx="2" fill="#fff6df"/>
+      <path d="M39 45Q39 35 51 35Q51 45 39 45Z" fill="#1f5a3d"/>
+      <path d="M38 50H51" stroke="#a4572f" stroke-width="2"/>
+    </g>
+    <text x="118" y="136" class="label">House blend coffee, 12 oz</text>
+    <text x="118" y="167" class="note">Whole bean · 2 × $18.00</text>
+    <text x="546" y="136" class="label right">$36.00</text>
+    <g transform="translate(0 217)">
+      <rect width="96" height="84" rx="10" fill="#efe6d6"/>
+      <ellipse cx="48" cy="69" rx="31" ry="4" fill="#d9cbae"/>
+      <path d="M62 30Q82 27 79 43Q78 53 63 53" fill="none" stroke="#a66e4e" stroke-width="6"/>
+      <path d="M21 24H66V53Q66 68 52 68H35Q21 68 21 53Z" fill="#bd8058"/>
+      <path d="M21 43Q43 51 66 43V54Q66 68 52 68H35Q21 68 21 54Z" fill="#dbb68b"/>
+      <ellipse cx="43.5" cy="24" rx="22.5" ry="5" fill="#efd5ae"/>
+      <ellipse cx="43.5" cy="24" rx="18.5" ry="3.2" fill="#54372c"/>
+      <path d="M32 36H34M49 40H51M41 31H43M56 34H58" stroke="#855438" stroke-width="2"/>
+    </g>
+    <text x="118" y="250" class="label">Stoneware mug</text>
+    <text x="118" y="281" class="note">1 × $24.00</text>
+    <text x="546" y="250" class="label right">$24.00</text>
+    <text y="359" class="label">Subtotal</text>
+    <text x="546" y="359" class="right" style="font-weight:bold;font-size:28px">$60.00</text>
+  </g>
+  <g transform="translate(654 24)">
+    <rect width="442" height="438" rx="15" fill="#184b35"/>
+    <text x="34" y="49" class="caption gold">AT CHECKOUT</text>
+    <text x="34" y="99" class="heading cream">Delivery</text>
+    <g transform="translate(32 139)">
+      <rect width="378" height="96" rx="10" fill="#fffdf9"/>
+      <g transform="translate(20 28)" fill="none" stroke="#20583d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M4 17V37H36V17M1 12L6 2H34L39 12M1 12Q1 23 10 16Q16 22 20 16Q25 22 30 16Q39 23 39 12ZM15 37V25H25V37"/>
+      </g>
+      <text x="77" y="43" class="label">Pickup</text>
+      <text x="77" y="70" class="note">At the roastery</text>
+      <text x="356" y="43" class="right label" style="fill:#1f5a3d">Free</text>
+    </g>
+    <g transform="translate(32 251)">
+      <rect width="378" height="96" rx="10" fill="#fffdf9"/>
+      <g transform="translate(19 28)" fill="none" stroke="#20583d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 30H2V7H26V30H15M26 30H29M39 30H42V21L35 13H26M27 21H41"/>
+        <circle cx="10" cy="31" r="5"/><circle cx="34" cy="31" r="5"/>
+      </g>
+      <text x="77" y="43" class="label">Shipping</text>
+      <text x="77" y="70" class="note">Standard US delivery</text>
+      <text x="356" y="43" class="right label">$9.00</text>
+    </g>
+    <text x="34" y="397" class="cream" style="font-size:18px">Prices before discounts and tax</text>
+  </g>
+</svg>

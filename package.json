@@ -1,0 +1,31 @@
+{
+  "name": "headless-storefront",
+  "description": "Build a catalog and shopping cart for your store with Node.js, Hono, and Flint Pay. For sellers using Stripe who want to offer shipping and local pickup.",
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch src/server.ts",
+    "start": "node --env-file-if-exists=.env src/server.ts",
+    "setup": "node --env-file-if-exists=.env scripts/setup.ts",
+    "check": "tsc --noEmit && node --test tests/unit/*.test.ts tests/integration/*.test.ts",
+    "test": "node --test tests/unit/*.test.ts",
+    "test:integration": "node --test tests/integration/*.test.ts",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "@flintpay/node": "8.0.0-beta.19",
+    "@hono/node-server": "1.19.17",
+    "hono": "4.13.13"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.10.2",
+    "@playwright/test": "1.64.0",
+    "@types/node": "24.19.1",
+    "typescript": "5.9.3"
+  }
+}
