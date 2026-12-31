@@ -6,7 +6,7 @@ The fictional store, Cedar & Stone, uses **Flint Pay** for products, orders, and
 
 ![Cedar & Stone example cart with two bags of coffee and a mug, a $60 subtotal, and a choice of free pickup or $9 shipping](docs/preview.svg)
 
-[Sign up for Flint Pay](https://app.withflintpay.com/sign-up?ref=github-headless-storefront) · [Storefront guide](https://developers.withflintpay.com/docs/guides/headless-storefront) · [All Flint examples](https://github.com/flint-pay/examples)
+[Sign up for Flint Pay](https://app.withflintpay.com/sign-up?ref=github-headless-storefront) · [Storefront guide](https://developers.withflintpay.com/docs/guides/headless-storefront?ref=github-headless-storefront) · [All Flint examples](https://github.com/flint-pay/examples)
 
 ## Quick start
 
@@ -80,6 +80,6 @@ The browser suite starts its own server on port 4190 and uses in-memory orders a
 ## More examples and guides
 
 - [Next.js checkout with loyalty rewards](https://github.com/flint-pay/nextjs-headless-checkout) and [Node.js webhook receiver](https://github.com/flint-pay/node-webhook-receiver)
-- [Build your own checkout](https://developers.withflintpay.com/docs/guides/headless-checkout), [secure your checkout](https://developers.withflintpay.com/docs/guides/headless-checkout-security), and [handle declines and retries](https://developers.withflintpay.com/docs/guides/declines-and-payment-attempts)
+- [Build your own checkout](https://developers.withflintpay.com/docs/guides/headless-checkout?ref=github-headless-storefront), [secure your checkout](https://developers.withflintpay.com/docs/guides/headless-checkout-security?ref=github-headless-storefront), and [handle declines and retries](https://developers.withflintpay.com/docs/guides/declines-and-payment-attempts?ref=github-headless-storefront)
 
 Adapted from the [original Cedar & Stone storefront](https://github.com/flint-pay/examples/tree/dab75c4b55cbf2080845f6e4d3b5ac5b6a780e01/headless/storefront) in Flint Pay examples. The original code and product illustrations are included under the [Apache License 2.0](LICENSE).
